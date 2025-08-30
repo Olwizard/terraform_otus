@@ -1,0 +1,41 @@
+# psycopg2-binary
+minio
+# pyjwt[crypto]==2.10.1
+# passlib[bcrypt]==1.7.4
+# python-multipart==0.0.20
+# httpx==0.24.1
+# requests==2.32.3
+# sqlalchemy
+# pyyaml==6.0.2
+pandas==2.3.0
+# bcrypt==3.2.2
+python-crontab==2.6.0
+# boto3==1.38.46
+# pyspark==3.5.2
+pyspark==4.0.0
+findspark==2.0.1
+matplotlib
+seaborn
+scipy
+boto3==1.34.0
+
+# jupyterlab==4.0.13
+# notebook==7.0.8
+# ipykernel==6.29.5
+# uvicorn==0.34.3
+# psycopg2-binary==2.9.10
+# minio==7.2.15
+# pyjwt[crypto]==2.10.1
+# passlib[bcrypt]==1.7.4
+# python-multipart==0.0.20
+# httpx==0.24.1
+# requests==2.32.3
+# sqlalchemy==2.0.41
+# pyyaml==6.0.2
+# pandas==2.3.0
+# bcrypt==3.2.2
+# python-crontab==2.6.0
+# boto3==1.38.46
+# # pyspark==3.5.2
+# pyspark==4.0.0
+# findspark==2.0.1
